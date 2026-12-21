@@ -1,1 +1,1 @@
-# rpg-mba-blender-bridge.-Selecione-Public.
+# rpg-mba-blender-bridge
