@@ -1,0 +1,45 @@
+{
+  "id": "test-001",
+  "objects": [
+    {
+      "shape": "cylinder",
+      "name": "Base",
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.2
+      ],
+      "color": [
+        0.15,
+        0.25,
+        0.4,
+        1
+      ]
+    },
+    {
+      "shape": "cone",
+      "name": "Cristal",
+      "location": [
+        0,
+        0,
+        1.2
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        1
+      ],
+      "color": [
+        0.1,
+        0.7,
+        0.9,
+        1
+      ]
+    }
+  ]
+}
